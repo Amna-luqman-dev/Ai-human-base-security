@@ -6,7 +6,7 @@
      • Full detection history table (all 12 entries, not just last 6)
      • Live refresh indicator
      • Each event shows type badge, message, timestamp
-
+zdvvvvvvvvvvvvvvvvvvvvvcmm,
    WHY A FILTER?
    When the system has been running a while the feed gets noisy.
    A filter lets you quickly see only intrusions or only system events
@@ -48,7 +48,7 @@ export const AlertsPage = {
             <button class="filter-tab" data-filter="warning">⚠ Warning</button>
             <button class="filter-tab" data-filter="info">● System</button>
           </div>
-          <span class="refresh-badge" id="alerts-refresh">—</span>
+          <span class="refresh-badge" id="alerts-refresh">-</span>
         </div>
 
         <!-- Two columns: event feed + detection history -->
