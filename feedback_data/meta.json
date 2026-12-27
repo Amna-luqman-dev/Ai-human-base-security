@@ -1,7 +1,7 @@
 {
-  "total": 13,
-  "correct": 8,
-  "false_alarm": 5,
+  "total": 15,
+  "correct": 9,
+  "false_alarm": 6,
   "samples": [
     {
       "id": 1791794324887,
@@ -92,6 +92,20 @@
       "label": "false_alarm",
       "camera_id": "front-door",
       "timestamp": "2026-11-11 12:56:27",
+      "person_count": 0
+    },
+    {
+      "id": 1798124955489,
+      "label": "false_alarm",
+      "camera_id": "front-door",
+      "timestamp": "2026-12-24 20:09:15",
+      "person_count": 0
+    },
+    {
+      "id": 1798124963420,
+      "label": "correct",
+      "camera_id": "front-door",
+      "timestamp": "2026-12-24 20:09:23",
       "person_count": 0
     }
   ]
