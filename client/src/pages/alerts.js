@@ -44,9 +44,9 @@ export const AlertsPage = {
         <div class="filter-bar">
           <div class="filter-tabs">
             <button class="filter-tab filter-tab--active" data-filter="all">All</button>
-            <button class="filter-tab" data-filter="danger">🚨 Danger</button>
-            <button class="filter-tab" data-filter="warning">⚠ Warning</button>
-            <button class="filter-tab" data-filter="info">● System</button>
+            <button class="filter-tab" data-filter="danger"> 🚨 Danger</button>
+            <button class="filter-tab" data-filter="warning"> ⚠ Warning</button>
+            <button class="filter-tab" data-filter="info"> ● System</button>
           </div>
           <span class="refresh-badge" id="alerts-refresh">-</span>
         </div>
